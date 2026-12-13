@@ -1,59 +1,54 @@
+﻿﻿// using System.Text;
+// int number = 305419896;
+// System.Console.WriteLine($"Число: {number}");
+// System.Console.WriteLine($"В hex: 0x{number:X8}");
+// System.Console.WriteLine($"Little-endian: {BitConverter.IsLittleEndian}");
+// byte[] numberbytes = BitConverter.GetBytes(number);
+// System.Console.WriteLine("Байты числа:");
+// System.Console.WriteLine(BitConverter.ToString(numberbytes));
+// string text = "Hello";
+// System.Console.WriteLine();
+// System.Console.WriteLine($"Текст: {text}");
+// byte[] textbytes = Encoding.UTF8.GetBytes(text);
+// System.Console.WriteLine("Байты текста UTF-8:");
+// System.Console.WriteLine(BitConverter.ToString(textbytes));
+
 using System.Text;
 
-int number = 305419896;
-Console.WriteLine($"Число: {number}");
-Console.WriteLine($"В hex: 0x{number:X8}");
-Console.WriteLine($"Little-endian: {BitConverter.IsLittleEndian}");
-byte[] numberBytes = BitConverter.GetBytes(number);
-Console.WriteLine("Байты числа:");
-Console.WriteLine(BitConverter.ToString(numberBytes));
-
-string text = "Hello";
-Console.WriteLine();
-Console.WriteLine($"Текст: {text}");
-byte[] textBytes = Encoding.UTF8.GetBytes(text);
-Console.WriteLine("Байты текста UTF-8:");
-Console.WriteLine(BitConverter.ToString(textBytes));
-
-foreach (int val in new[] { 1, 256, 65536 })
-{
-    Console.WriteLine($"Число {val}: {BitConverter.ToString(BitConverter.GetBytes(val))}");
-}
-
-string text2 = "ABC";
+string text2 = "Привет";
 byte[] textBytes2 = Encoding.UTF8.GetBytes(text2);
-Console.WriteLine();
-Console.WriteLine($"Текст: {text2}");
-Console.WriteLine($"Количество символов: {text2.Length}");
-Console.WriteLine($"Количество байтов UTF-8: {textBytes2.Length}");
-Console.WriteLine($"Байты: {BitConverter.ToString(textBytes2)}");
+System.Console.WriteLine();
+System.Console.WriteLine($"Текст: {text2}");
+System.Console.WriteLine($"Количество символов: {text2.Length}");
+System.Console.WriteLine($"Количество байтов UTF-8: {textBytes2.Length}");
+System.Console.WriteLine($"Байты: {BitConverter.ToString(textBytes2)}");
 
-string textRu = "Привет";
-byte[] textBytesRu = Encoding.UTF8.GetBytes(textRu);
-Console.WriteLine();
-Console.WriteLine($"Текст: {textRu}");
-Console.WriteLine($"Количество символов: {textRu.Length}");
-Console.WriteLine($"Количество байтов UTF-8: {textBytesRu.Length}");
-Console.WriteLine($"Байты: {BitConverter.ToString(textBytesRu)}");
+// using System.Text;
 
-string english = "A";
-string russian = "А";
-Console.WriteLine($"Английская A: {BitConverter.ToString(Encoding.UTF8.GetBytes(english))}");
-Console.WriteLine($"Русская А: {BitConverter.ToString(Encoding.UTF8.GetBytes(russian))}");
+// string english = "A";
+// string russian = "А";
+// byte[] englishBytes = Encoding.UTF8.GetBytes(english);
+// byte[] russianBytes = Encoding.UTF8.GetBytes(russian);
+// System.Console.WriteLine($"А: {BitConverter.ToString(englishBytes)}");
+// System.Console.WriteLine($"А: {BitConverter.ToString(russianBytes)}");
 
-string text3 = "Привет";
-byte[] bytes = Encoding.UTF8.GetBytes(text3);
-string restored = Encoding.UTF8.GetString(bytes);
-Console.WriteLine($"Исходная строка: {text3}");
-Console.WriteLine($"Восстановленная: {restored}");
+// using System.Text;
 
-int number2 = 123456789;
-byte[] bytes2 = BitConverter.GetBytes(number2);
-int restored2 = BitConverter.ToInt32(bytes2, 0);
-Console.WriteLine($"Исходное число: {number2}");
-Console.WriteLine($"Восстановленное: {restored2}");
-Console.WriteLine($"Байты: {BitConverter.ToString(bytes2)}");
+// string text3 = "Привет";
+// byte[] bytes = Encoding.UTF8.GetBytes(text3);
+// string restored = Encoding.UTF8.GetString(bytes);
+// System.Console.WriteLine($"Исходная строка: {text3}");
+// System.Console.WriteLine($"Восстановленная: {restored}");
 
-byte[] data = { 0x41, 0x42, 0x43 };
-Console.WriteLine($"Байты: {BitConverter.ToString(data)}");
-Console.WriteLine($"Как текст UTF-8: {Encoding.UTF8.GetString(data)}");
+// int number2 = 123456789;
+// byte[] bytes2 = BitConverter.GetBytes(number2);
+// int restored2 = BitConverter.ToInt32(bytes2, 0);
+// System.Console.WriteLine($"Исходное число: {number2}");
+// System.Console.WriteLine($"Восстановленное: {restored2}");
+// System.Console.WriteLine($"Байты: {BitConverter.ToString(bytes2)}");
+
+// using System.Text;
+
+// byte[] data = { 0x41, 0x42, 0x43 };
+// System.Console.WriteLine($"Байты: {BitConverter.ToString(data)}");
+// System.Console.WriteLine($"Как текст UTF-8: {Encoding.UTF8.GetString(data)}");
